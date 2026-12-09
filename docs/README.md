@@ -10,6 +10,10 @@ Esta carpeta junta todo lo que se trabajó en el plan de organización de CV, Li
 - [`busqueda-laboral.md`](./busqueda-laboral.md) — Búsqueda curada de oportunidades (consultoría en Bolivia + remoto), con la estrategia de Upwork.
 - [`deployment.md`](./deployment.md) — Cómo está desplegado el sitio y el stack técnico.
 
+## Proyecto relacionado (repo aparte)
+
+- **[job-application-tracker](https://github.com/AdoxNotFound/job-application-tracker)** (privado) — Kanban de seguimiento de postulaciones (Next.js + MongoDB + auth), para registrar las aplicaciones a las oportunidades de `busqueda-laboral.md`. Queda en su propio repo porque es una app con su propia base de datos y dependencias, no documentación.
+
 ## ⚠️ Esto tiene fecha
 
 Todo lo de `busqueda-laboral.md` se armó en **octubre de 2026**. Hoy es diciembre — la mayoría de las ofertas puntuales que lista ya tienen la fecha de cierre vencida. Sirve como referencia de la estrategia (qué canales funcionaron, qué empresas calzan, el filtro de idioma/geografía que se descubrió), pero si la idea es postular de verdad ahora, conviene rehacer la búsqueda en vez de usar esos links directamente.
